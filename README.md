@@ -1,7 +1,7 @@
 # Node.js with MySQL Database
 
 A scalable Node.js application using Express and MySQL.Simple Note Backend Application that works with MySql database.
-structure of this project is production.How to use routes to define prefix path in api.how to use middleware.
+How to use routes to define prefix path in api.how to use middleware.
 
 Project structure used:
 Route → Controller → Service → Repository → DB
