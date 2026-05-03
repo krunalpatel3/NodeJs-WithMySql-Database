@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-with-mysql",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "migrate": "knex migrate:latest --knexfile src/Database/knexfile.js",
+    "migrate:rollback": "knex migrate:rollback --knexfile src/Database/knexfile.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.1.2",
+    "knex": "^3.2.9",
+    "mysql2": "^3.22.2"
+  }
+}
